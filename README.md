@@ -67,3 +67,7 @@ npm run preview
 5. موصل AI اختياري لمسودات الفيديو ومواصفات الأدوات — الكود متاح؛ يحتاج إعداد أسرار المزود على خادم.
 6. النشر العام — ملف GitHub Pages اليدوي جاهز؛ تفعيل Pages وتشغيل النشر لم يتم بعد.
 لا تعتبر أي ميزة مكتملة قبل اختبارها في المتصفح.
+
+---
+
+**Ownership certificate:** [ZOP-2026-032](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-032) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
